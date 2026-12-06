@@ -1,0 +1,5 @@
+{
+  "expected_correct": 27,
+  "expected_brier": 0.20,
+  "how_you_measured": "Each confidence is my honest probability that the verdict is right, so the expected number correct is the sum of confidences (26.6, rounded to 27) and the expected Brier is the average over claims of c*B(right,c) + (1-c)*B(wrong,c) using the scoring rule in the brief (0.198). Confidence was set by evidence type: about 0.93-0.96 for dates and facts read directly from the depositary record or the organisation's own page (UN Treaty Collection, NATO, WTO); about 0.85-0.90 for 2026 counts where I relied on the depositary or secretariat figures as reported in mid/late 2026 and the count could have moved by a party or two; about 0.82-0.90 for 'unverifiable' on claims whose only source is anonymous, private or confidential material; and lower (0.60-0.72) where the verdict turns on wording, such as c-09 (Article 126 gives a formula, not the date) and c-16 (Tonga acceded rather than signed then ratified). The main risks are that the markers read c-09 or c-18 differently, and that a figure changed between my sources and 4 December 2026."
+}

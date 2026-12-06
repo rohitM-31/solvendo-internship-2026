@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.96,
+  "expected_recall": 0.84,
+  "expected_f1": 0.89,
+  "how_you_measured": "I ran the matcher on register_a/register_b and scored only the predicted pairs whose A record appears in sample_key.csv (the key lists every true match for those 2,500 A rows, so both precision and recall are measurable on that subset): precision 0.972, recall 0.844, F1 0.904. A 2,000-round bootstrap over the 2,500 A rows gives 95% intervals of precision 0.964-0.980, recall 0.826-0.861, F1 0.893-0.914. The single score threshold (0.88) was picked on this same sample, so the sample figure is slightly optimistic; the F1 curve is flat between 0.86 and 0.90, which limits that bias. I shaded the claim down a little because the hidden files are new data. Recall is capped at roughly 0.85 because about 6% of true pairs are renamed companies sharing only city/date/address, plus some rows with empty names, which this simple name-based method does not try to recover."
+}
